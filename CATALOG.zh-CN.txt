@@ -1,0 +1,65 @@
+Mooshroom Energy 2.0.0-preview.5 / Minecraft 26.2
+aste
+主页 https://www.aste.uk
+
+完整配方和效果见 README.md 的折叠说明。以下为物品基础数值，动态汉堡默认夹料为熟牛肉。
+薯条 = 2 烤马铃薯 + 纸 + 红色染料。
+龙蛋的击退免疫为每个蛋 10 分钟。
+
+aste:mooshroom_energy  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:mooshroom_energy_absolute_zero  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:mooshroom_energy_pink  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:mooshroom_energy_zero_ultra  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:mooshroom_big  饥饿 14 / 饱和 19.9 / 食用 4.0 秒
+aste:mooshroom_big_grand  饥饿 15 / 饱和 26.9 / 食用 4.8 秒
+aste:mooshroom_donalds  饥饿 10 / 饱和 12 / 食用 3 秒
+aste:fried_egg  饥饿 1 / 饱和 1.1 / 食用 0.8 秒
+aste:fried_blue_egg  饥饿 1 / 饱和 1.1 / 食用 0.8 秒
+aste:fried_brown_egg  饥饿 1 / 饱和 1.1 / 食用 0.8 秒
+aste:fried_turtle_egg  饥饿 1 / 饱和 1.9 / 食用 0.8 秒
+aste:fried_sniffer_egg  饥饿 2 / 饱和 4.5 / 食用 1.6 秒
+aste:fried_dragon_egg  饥饿 2 / 饱和 8.1 / 食用 1.6 秒
+aste:sunflower_butter  饥饿 2 / 饱和 4 / 食用 1.6 秒
+aste:chocolate_block  饥饿 4 / 饱和 2 / 食用 1.6 秒
+aste:macaron  饥饿 3 / 饱和 2 / 食用 1.6 秒
+aste:small_cake  饥饿 3 / 饱和 0.6 / 食用 1.6 秒
+aste:sauteed_kale  饥饿 5 / 饱和 6 / 食用 1.6 秒
+aste:raccoon_cupcake  饥饿 3 / 饱和 8 / 食用 1 秒
+aste:mooshroom_big_blue_egg  饥饿 14 / 饱和 19.9 / 食用 4.0 秒
+aste:mooshroom_big_brown_egg  饥饿 14 / 饱和 19.9 / 食用 4.0 秒
+aste:mooshroom_big_turtle_egg  饥饿 14 / 饱和 20.7 / 食用 4.0 秒
+aste:mooshroom_big_sniffer_egg  饥饿 15 / 饱和 23.3 / 食用 4.8 秒
+aste:iced_water_i  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:iced_water_ii  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:iced_water_iii  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:cocktail_classic  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:cocktail_absolute_zero  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:cocktail_pink  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:cocktail_zero_sugar  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:cocktail_iced  饥饿 0 / 饱和 0 / 食用 3 秒
+aste:berry_frappe  饥饿 4 / 饱和 3 / 食用 3 秒
+aste:berry_hot_drink  饥饿 4 / 饱和 3 / 食用 3 秒
+aste:sunflower_frappe  饥饿 6 / 饱和 8 / 食用 3 秒
+aste:sunflower_hot_drink  饥饿 6 / 饱和 8 / 食用 3 秒
+aste:chocolate_frappe  饥饿 8 / 饱和 6 / 食用 3 秒
+aste:chocolate_hot_drink  饥饿 8 / 饱和 6 / 食用 3 秒
+aste:blossom_frappe  饥饿 2 / 饱和 2 / 食用 3 秒
+aste:blossom_hot_drink  饥饿 2 / 饱和 2 / 食用 3 秒
+aste:sandwich_egg_1  饥饿 6 / 饱和 7.1 / 食用 2.4 秒
+aste:sandwich_egg_2  饥饿 7 / 饱和 8.2 / 食用 3.2 秒
+aste:sandwich_egg_3  饥饿 8 / 饱和 9.3 / 食用 4.0 秒
+aste:sandwich_blue_egg_1  饥饿 6 / 饱和 7.1 / 食用 2.4 秒
+aste:sandwich_blue_egg_2  饥饿 7 / 饱和 8.2 / 食用 3.2 秒
+aste:sandwich_blue_egg_3  饥饿 8 / 饱和 9.3 / 食用 4.0 秒
+aste:sandwich_brown_egg_1  饥饿 6 / 饱和 7.1 / 食用 2.4 秒
+aste:sandwich_brown_egg_2  饥饿 7 / 饱和 8.2 / 食用 3.2 秒
+aste:sandwich_brown_egg_3  饥饿 8 / 饱和 9.3 / 食用 4.0 秒
+aste:sandwich_turtle_egg_1  饥饿 6 / 饱和 7.9 / 食用 2.4 秒
+aste:sandwich_turtle_egg_2  饥饿 7 / 饱和 9.8 / 食用 3.2 秒
+aste:sandwich_turtle_egg_3  饥饿 8 / 饱和 11.7 / 食用 4.0 秒
+aste:sandwich_sniffer_egg_1  饥饿 7 / 饱和 10.5 / 食用 3.2 秒
+aste:sandwich_sniffer_egg_2  饥饿 9 / 饱和 15.0 / 食用 4.8 秒
+aste:sandwich_sniffer_egg_3  饥饿 11 / 饱和 19.5 / 食用 6.4 秒
+aste:sandwich_dragon_egg_1  饥饿 7 / 饱和 14.1 / 食用 3.2 秒
+aste:sandwich_dragon_egg_2  饥饿 9 / 饱和 22.2 / 食用 4.8 秒
+aste:sandwich_dragon_egg_3  饥饿 11 / 饱和 30.3 / 食用 6.4 秒
