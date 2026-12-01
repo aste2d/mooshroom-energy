@@ -19,6 +19,8 @@ A cozy spread of fried eggs, stacked sandwiches, burgers, small snacks, and craf
 
 **Version 2.0.0 · Fabric + Polymer**
 
+> **Fabric only from 2.0.0 onward.** The legacy datapack is no longer maintained. Previous datapack downloads remain available for historical use; all future updates are for the Fabric mod.
+
 Available for 13 Minecraft Java releases from 1.21.4 through 26.3. Choose the exact build and dependencies in [COMPATIBILITY.md](COMPATIBILITY.md). Names, tooltips, advancements and messages follow each player’s language: English, Simplified Chinese, Traditional Chinese or Japanese.
 
 ## ✨ Highlights
