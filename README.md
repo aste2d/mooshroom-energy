@@ -3,7 +3,9 @@
   <p><b>Vanilla-friendly foods, snacks, and crafted drinks for your Minecraft table.</b></p>
   <p>
     <a href="https://www.aste.uk">aste</a> ·
-    <a href="https://modrinth.com/datapack/energy">Modrinth</a>
+    <a href="https://modrinth.com/datapack/energy">
+      <img src="https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth">
+    </a>
   </p>
 </div>
 
