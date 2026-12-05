@@ -6,6 +6,8 @@
 
 Mooshroom Energy adds fried eggs, sandwiches, burgers, snacks and drinks made from vanilla ingredients. Servings can be placed on surfaces, and drinks support potion mixing, ice tiers and heating.
 
+Read in other languages: [简体中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/mooshroom-energy/blob/main/README.ja_jp.md)
+
 ## Placing food and drinks
 
 Right-click a surface within **2 blocks** to place one serving. In Survival, breaking it returns the item with its name, filling, ice tier and mixed potions preserved. Creative breaking follows vanilla Creative rules.
@@ -76,8 +78,6 @@ The [reference document](https://github.com/aste2d/mooshroom-energy/blob/main/do
 - Original drinks and snacks: [Lyera](https://x.com/LyeraMC).
 - Additional player-head references: [Minecraft Heads](https://minecraft-heads.com/) contributors, including `thestexe`, `DorkOrc` and `haiman233`.
 - This fan-made Minecraft project is not affiliated with or endorsed by Monster Energy® or McDonald's®. Mooshroom Energy and Big Moosh are fictional in-game names.
-
-Other languages: [English](https://github.com/aste2d/mooshroom-energy/blob/main/README.md) · [简体中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/mooshroom-energy/blob/main/README.ja_jp.md)
 
 ## License
 

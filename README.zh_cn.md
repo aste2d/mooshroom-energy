@@ -6,6 +6,8 @@
 
 Mooshroom Energy 使用原版材料制作煎蛋、三明治、汉堡、零食与饮品。食物可以摆放在方块表面，饮品支持混合药水、加冰和加热。
 
+Read in other languages: [English](https://github.com/aste2d/mooshroom-energy/blob/main/README.md) · [繁體中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/mooshroom-energy/blob/main/README.ja_jp.md)
+
 ## 摆放食物与饮品
 
 右键点击 **2 格以内**的表面，摆放一份食物。生存模式下打破摆放的食物，会返还原物品，并保留名称、夹馅、冰等级和混合药水。创造模式的破坏遵循原版规则。
@@ -76,8 +78,6 @@ Mooshroom Energy 使用原版材料制作煎蛋、三明治、汉堡、零食与
 - 原始饮品与零食：[Lyera](https://x.com/LyeraMC)。
 - 补充头颅参考：[Minecraft Heads](https://minecraft-heads.com/) 社区，包括 `thestexe`、`DorkOrc` 和 `haiman233`。
 - 本 Minecraft 同人项目与 Monster Energy® 或 McDonald's® 没有关联，也未获得其背书。Mooshroom Energy 和 Big Moosh 为游戏内虚构名称。
-
-Other languages: [English](https://github.com/aste2d/mooshroom-energy/blob/main/README.md) · [简体中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/mooshroom-energy/blob/main/README.ja_jp.md)
 
 ## License
 

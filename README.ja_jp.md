@@ -6,6 +6,8 @@
 
 Mooshroom Energy は、バニラの素材から作る目玉焼き、サンドイッチ、バーガー、お菓子、飲み物を追加します。食べ物はブロックの上に置くことができ、飲み物はポーションの混合、氷の追加、加熱に対応します。
 
+Read in other languages: [English](https://github.com/aste2d/mooshroom-energy/blob/main/README.md) · [简体中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_tw.md)
+
 ## 食べ物と飲み物を置く
 
 **2 ブロック以内**の面を右クリックすると、1 個を置きます。サバイバルで壊すと、名前、具材、氷の段階、混ぜたポーションを保持したアイテムが戻ります。クリエイティブでの破壊はバニラの規則に従います。
@@ -76,8 +78,6 @@ Mooshroom Energy は、バニラの素材から作る目玉焼き、サンドイ
 - 元の飲み物とお菓子：[Lyera](https://x.com/LyeraMC)。
 - 追加の頭テクスチャの参考：[Minecraft Heads](https://minecraft-heads.com/) の投稿者。`thestexe`、`DorkOrc`、`haiman233` など。
 - この非公式 Minecraft プロジェクトは、Monster Energy® や McDonald's® と関係がなく、両社の公認でもありません。Mooshroom Energy と Big Moosh はゲーム内の架空の名称です。
-
-Other languages: [English](https://github.com/aste2d/mooshroom-energy/blob/main/README.md) · [简体中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/mooshroom-energy/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/mooshroom-energy/blob/main/README.ja_jp.md)
 
 ## License
 
