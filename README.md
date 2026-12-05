@@ -1,48 +1,33 @@
-<div align="center">
-  <h1>🍄 Mooshroom Energy</h1>
-  <p><b>Vanilla-friendly foods, snacks, and crafted drinks for your Minecraft table.</b></p>
-  <p>
-    <a href="https://modrinth.com/datapack/energy">
-      <img src="https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth">
-    </a>
-  </p>
-</div>
+# Mooshroom Energy
 
-<p align="center">
+[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/energy) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/mooshroom-energy)
+
+<p align="left">
   <img src="https://cdn.modrinth.com/data/cached_images/c4d951b7e51c55b1c0ebb1b41009a5a9c874a9e9.jpeg" alt="Mooshroom Energy in-game showcase featuring burgers, fries, and energy drinks" width="100%">
 </p>
 
-## 🌟 Introduction
+Mooshroom Energy adds fried eggs, sandwiches, burgers, snacks and drinks made from vanilla ingredients. Food and drinks can be placed on surfaces and picked up again. Drinks support potion mixing, ice tiers and heating.
 
-A cozy spread of fried eggs, stacked sandwiches, burgers, small snacks, and crafted drinks designed to feel right at home in vanilla Minecraft. Give overlooked ingredients—like Sea Pickles, Tall Grass, Beetroot Soup, Breeze Rods, and Eyeblossoms—a fresh purpose at the crafting table. Set a serving down to decorate your base, pick it back up when you head out, mix potions into chilled drinks, choose your ice tier, or warm a frappe by the campfire.
+## Placing food and drinks
 
-> **Synergy:** Pairs naturally with [Food Balance](https://modrinth.com/datapack/food-balance) and Apple Enchant for expanded vanilla-friendly food mechanics.
+Right-click a surface within **2 blocks** to place one serving. In Survival, breaking it returns the item with its name, filling, ice tier and mixed potions preserved. Aim into the air or farther away to eat or drink instead.
 
-**Version 2.0.0 · Fabric + Polymer**
+## Collection
 
-> **Fabric only from 2.0.0 onward.** The legacy datapack is no longer maintained. Previous datapack downloads remain available for historical use; all future updates are for the Fabric mod.
-
-Available for 13 Minecraft Java releases from 1.21.4 through 26.3. Choose the exact build and dependencies in [COMPATIBILITY.md](COMPATIBILITY.md). Names, tooltips, advancements and messages follow each player’s language: English, Simplified Chinese, Traditional Chinese or Japanese.
-
-## ✨ Highlights
-
-- **Vanilla-Friendly & Server-Side** — Built on Fabric + Polymer. Install it on your server and matching vanilla Java clients can join right away with no client mod or resource pack required.
-- **Placeable Servings** — Right-click a surface within 2 blocks to set a serving on the table; break it in Survival to pick the exact item back up with its custom name, filling, ice tier, and mixed potions intact.
-- **Mix, Chill, or Warm** — Brew four Energy flavors, mix up to 8 drinkable, splash, or lingering potions into a single Cocktail or Iced Water, chill drinks with Ice / Packed Ice / Blue Ice, or warm Frappes into Hot Drinks over a Furnace, Smoker, or Campfire.
-- **In-Game Collection Guide** — Includes an 18-milestone advancement tab with recipes right in the tooltips, alongside the shared **aste** project tab.
+Obtain any food or drink from the mod to unlock its collection advancement tab. Advancement tooltips show recipes and obtaining instructions.
 
 <details>
 <summary><b>Full 56-item visual catalog</b></summary>
 
-<p align="center">
+<p align="left">
   <a href="docs/assets/cafe-display-compact.svg"><img src="docs/assets/cafe-display-compact.png" alt="Full 56-item Mooshroom Energy collection, with eggs, burgers and sandwiches on the left and snacks, ingredients and drinks on the right" width="100%"></a>
 </p>
 
 </details>
 
-## 🍴 From the kitchen
+## Food
 
-<p align="center">
+<p align="left">
   <img src="docs/assets/modrinth-kitchen-showcase.png" alt="Mooshroom Energy kitchen showcase: fried eggs, burgers, stacked sandwiches, and snacks" width="100%">
 </p>
 
@@ -140,16 +125,16 @@ Turtle, Sniffer, and Dragon Egg Burgers double these durations to **1200 seconds
 
 </details>
 
-## 🧉 At the drinks counter
+## Drinks
 
-<p align="center">
+<p align="left">
   <img src="https://cdn.modrinth.com/data/cached_images/e2d66b4e62f25bd44f8b7e466c3f0cf467a49be4.jpeg" alt="Mooshroom Energy drinks in-game showcase" width="100%">
 </p>
 
 <details>
 <summary><b>Visual guide: Energy, Cocktails, Iced Water, Frappes &amp; Hot Drinks</b></summary>
 
-<p align="center">
+<p align="left">
   <img src="docs/assets/modrinth-drinks-showcase.png" alt="Mooshroom Energy drinks counter visual menu: energy cans, cocktails, iced water, frappes, and hot drinks" width="100%">
 </p>
 
@@ -220,10 +205,10 @@ All four Frappes take 3 seconds to drink, and any potions mixed into the Iced Wa
 
 </details>
 
-## 🧭 Advancements & installation
+## Advancements
 
 <details>
-<summary><b>Advancements and the aste collection</b></summary>
+<summary>Collection advancements</summary>
 
 The shared **aste** tab lists loaded projects under a plain Golden Carrot against a moss background, staying silent on login and reload.
 Mooshroom Energy also adds its own collection tab, unlocked as soon as any food or drink from the mod enters your inventory. Hover over any milestone to read its crafting recipe or obtaining instructions.
@@ -240,15 +225,7 @@ Mooshroom Energy also adds its own collection tab, unlocked as soon as any food 
 
 Every collection milestone triggers on inventory pickup. You can collect items in any order, and the four Mooshroom Energy flavors are tracked across separate acquisitions. Mixing potions into Iced Water keeps it as Iced Water and does not count as obtaining a Cocktail.
 
-Run `/aste` or `/trigger aste_home` to print a clickable [homepage](https://www.aste.uk) link in chat, since the vanilla advancement screen does not support clickable web links.
-
-Apple Enchant and Food Balance are also detected from their legacy data resources while this mod is installed. Miller’s Planet requires its fork marker or an explicit Miller name; upstream Carpet Sky Additions is not listed as an aste project.
-
 </details>
-
-Install **Fabric Loader 0.20.1+**, this mod, and the **Fabric API** and **Polymer** versions listed for your Minecraft release in [COMPATIBILITY.md](COMPATIBILITY.md). Use **Java 21 for 1.21.x**, or **Java 25 for 26.x**. Server Translations API is bundled. Matching vanilla Java clients can join straight away without installing anything extra. Singleplayer works with a standard local Fabric setup.
-
-Remove the old Mooshroom Energy datapack when upgrading; [Food Balance](https://modrinth.com/datapack/food-balance) can remain installed alongside it. All custom items use the `aste:` namespace. The shared **aste** advancement tab lists loaded projects; food and drink milestones appear in the separate **Mooshroom Energy** collection tab.
 
 <details>
 <summary><b>Placing, picking up, and migrating legacy items</b></summary>
@@ -272,7 +249,20 @@ The legacy `aste:cocktail_iced` ID remains loadable for older items, while newly
 </details>
 
 <details>
-<summary><b>Build &amp; texture status (for GitHub / contributors)</b></summary>
+<summary>Installation and compatibility</summary>
+
+Version 2.0.0 and later use Fabric. The legacy datapack is no longer maintained; older downloads remain available.
+
+Install **Fabric Loader 0.20.1+**, this mod, and the **Fabric API** and **Polymer** versions listed for your Minecraft release in [COMPATIBILITY.md](COMPATIBILITY.md). Use **Java 21 for 1.21.x**, or **Java 25 for 26.x**. Server Translations API is bundled. Matching vanilla Java clients can join straight away without installing anything extra. Singleplayer works with a standard local Fabric setup.
+
+Remove the old Mooshroom Energy datapack when upgrading; [Food Balance](https://modrinth.com/datapack/food-balance) can remain installed alongside it. All custom items use the `aste:` namespace. The shared **aste** advancement tab lists loaded projects; food and drink milestones appear in the separate **Mooshroom Energy** collection tab.
+
+Names, tooltips, advancements and messages support English, Simplified Chinese, Traditional Chinese and Japanese.
+
+</details>
+
+<details>
+<summary>Technical details</summary>
 
 Build each version’s adapted source target with its own Gradle wrapper and the Java version listed in [COMPATIBILITY.md](COMPATIBILITY.md):
 
@@ -280,17 +270,29 @@ Build each version’s adapted source target with its own Gradle wrapper and the
 ./gradlew.bat build
 ```
 
-The build runs unit tests along with an isolated server GameTest world. The release bundle includes `source-targets.zip` with all 13 adapted source targets, approved texture PNGs and the editable display SVG.
+The build runs unit tests along with an isolated server GameTest world. The release bundle includes `source-targets.zip` with all 13 adapted source targets, texture PNGs and the editable display SVG.
 
-The approved redraw set contains **56 appearances**, all published, verified and embedded in version 2.0.0. Both head layers are preserved, and skin rendering uses the standard Minecraft skin service. See `TEXTURES.md` and `integrations/aste-hub/README.md` in the repository for details.
+The texture set contains **56 appearances**, all published, verified and embedded in version 2.0.0. Both head layers are preserved, and skin rendering uses the standard Minecraft skin service. See `TEXTURES.md` and `integrations/aste-hub/README.md` in the repository for details.
 
 </details>
 
-## 🙏 Credits & legal
+## Credits
 
 - **Original drinks & snacks:** [Lyera](https://x.com/LyeraMC)
 - **Additional player-head references:** [Minecraft Heads](https://minecraft-heads.com/) contributors (`thestexe`, `DorkOrc`, `haiman233`, and others; full per-item attribution in `CREDITS.md`)
 - **Disclaimer:** This fan-made Minecraft project is not affiliated with or endorsed by Monster Energy® or McDonald's®. Names such as *Mooshroom Energy* and *Big Moosh* are fictional in-game names.
-- **Permissions:** You are free to include this project in modpacks (linking back to the [Modrinth page](https://modrinth.com/datapack/energy)), share the official page, and modify it for personal use.
 
-<p align="center"><a href="https://www.aste.uk">aste</a></p>
+## License
+
+**All Rights Reserved**
+
+✅ **You are free to:**
+
+- Add this mod to your modpacks (provided with the **[Modrinth download link](https://modrinth.com/datapack/energy)**).
+- Share the official [Modrinth page](https://modrinth.com/datapack/energy) with others.
+- Modify the code strictly for **personal use**.
+
+❌ **Without explicit permission, you CANNOT:**
+
+- Reupload this mod or its files anywhere else.
+- Use the code, assets, or mechanics in other public projects.
