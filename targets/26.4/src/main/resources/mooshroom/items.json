@@ -1,0 +1,2678 @@
+[
+  {
+    "id": "mooshroom_energy",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjYwOTIyNywKICAicHJvZmlsZUlkIiA6ICJiOWIzY2RlZmIyZmQ0YWY1ODQxMGViZWZjY2ZmYTBhYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJpbnRlcnNlY2F0byIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YTU5MWY4MjE4Mjg2OTZjNjg2N2U0MTcyMjhhNGM4NjAzMWEzYWQ1MDkyN2EyZTA2NGEyNzg4NjcwNmVjZjlkIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:haste",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "green",
+        "font": "minecraft:default",
+        "bold": true,
+        "italic": false,
+        "translate": "item.aste.mooshroom_energy"
+      },
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "mooshroom_energy_absolute_zero",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjYxMzg2NCwKICAicHJvZmlsZUlkIiA6ICJkZWFmNjAxNDU1NDY0MGU5YWJmNmUyMWZiZDgyZDU2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBaWxvcnlLIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QzOTJjYmFhYmZkMzdkNTFmMGNhOTVjZTRhM2ZjMDkwYmNkNzNiYWZjMTA4NzE4MTY3ZDk1M2Q1Y2FjNzc1MDgiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:dolphins_grace",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "#a4d6ea",
+        "font": "minecraft:default",
+        "bold": true,
+        "italic": false,
+        "translate": "item.aste.mooshroom_energy_absolute_zero"
+      },
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "mooshroom_energy_pink",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjYxOTM2MCwKICAicHJvZmlsZUlkIiA6ICI2NGY0MGFiNzFmM2E0NGZiYjg0N2I5ZWFhOWZjNDRlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJvZGF2aWRjZXNhciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNWU3ZjYxN2VkNDQ2YmNmMTFmZTM2NjM4ZWE5ZjU4ODI4MWZmODgwYzI1MTZhNGU2N2U2M2M4MTRkOTVlZWQwIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:regeneration",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "#fd267c",
+        "font": "minecraft:default",
+        "bold": true,
+        "italic": false,
+        "translate": "item.aste.mooshroom_energy_pink"
+      },
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "mooshroom_energy_zero_ultra",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjYyNDg0NywKICAicHJvZmlsZUlkIiA6ICI3NTcxNGVkNWZiNGE0YTZiOTdmZmNjZTUxNjhhOTBiYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJHcmFwaGF4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdiNGU1M2E1MjFjMDc5MmZkZGRlZTczMzNkNmI0ZWU3NzBjOWM2MWUyMjUyMDE5ODNmMjJhN2M5ZmRkYmYzYjkiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:night_vision",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "white",
+        "font": "minecraft:default",
+        "bold": true,
+        "italic": false,
+        "translate": "item.aste.mooshroom_energy_zero_ultra"
+      },
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "mooshroom_big",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjYyOTI5OCwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mNGNkZDVjZGJlOTM2ZGJiMjM1Y2YwOGQ1MWIyMTI5NjFkZjQyZWJjMzc4NDI4MDYyNWI2ZGM1ZmFjYjUyMDQyIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_big"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:strength",
+                "duration": 220,
+                "amplifier": 1
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:food": {
+        "nutrition": 14,
+        "saturation": 19.9,
+        "can_always_eat": false
+      },
+      "minecraft:custom_data": {
+        "aste_burger": {
+          "filling": "minecraft:cooked_beef"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "italic": false,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mooshroom_big_grand",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjYzNDYzMiwKICAicHJvZmlsZUlkIiA6ICI1NjExYmE1MjFmNDM0OWYwOWE0MTI5ZTM0NjQzMDM1OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHdXlOYW1lZEthaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg0N2Y4NWI4ZGQzODNmMzE2ODgwYmYxNzdhNDMxZmY2MGExMjAxMTRlY2YzNzc2YjQ4ZTBkODdlM2ZhNDJlYzgiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_big_grand"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 4.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:strength",
+                "duration": 440,
+                "amplifier": 1
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:food": {
+        "nutrition": 15,
+        "saturation": 26.9,
+        "can_always_eat": false
+      },
+      "minecraft:custom_data": {
+        "aste_burger": {
+          "filling": "minecraft:cooked_beef"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "italic": false,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mooshroom_donalds",
+    "client_item": "minecraft:baked_potato",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY0MDEzMCwKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM5YmViM2JhMWUwODRkMTA1NWM2OWE1MDNhY2I4ODg2NGI4MWM0NmRmMDVjNDZhYWI1N2U0ODRiZDBjYmQ1MiIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:resistance",
+                "duration": 600,
+                "amplifier": 0
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_donalds"
+      },
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 10,
+        "saturation": 12,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "fried_egg",
+    "client_item": "minecraft:cooked_chicken",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY0NDg3OCwKICAicHJvZmlsZUlkIiA6ICI5YWRmNmRlNTJkNjE0MzA2YmEzNzQ2NWU1ZDIyYThjMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJMb3JkX29mX3hpYW95YW8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJmZjQyNzM5MDZjY2M0ODZlZWZmMTQ4ZWZjZmU5Y2I0ZjU0ZDVlYTI0YmIxNmJhNjc3OGIwMWI0YzZmYWM1ZSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.fried_egg"
+      },
+      "minecraft:food": {
+        "nutrition": 1,
+        "saturation": 1.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 0.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "fried_blue_egg",
+    "client_item": "minecraft:cooked_chicken",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjk5NTkyOSwKICAicHJvZmlsZUlkIiA6ICIyYTYyNjUyZjFlOTY0YTMyYjE0YWRjYjM1NzEwZjdkOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJvazFlX19fIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIxZTM2MTg4MGViYTRiZDZmZTZkOGZlMTc3NzJjNWNmYWZmMWQxNzdiNjkzYTJiNjZjMTRlNmQyMmE1ZWE4NGIiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.fried_blue_egg"
+      },
+      "minecraft:food": {
+        "nutrition": 1,
+        "saturation": 1.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 0.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "fried_brown_egg",
+    "client_item": "minecraft:cooked_chicken",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY1MzcyNiwKICAicHJvZmlsZUlkIiA6ICJiMWQ4MTJlYzI4YTU0NDNhOTUxODhmNDkyZjVjYzIyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhMyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NWU0M2M4MzBhNjNhZmUxZWI1ZjEzOTBlNDU3YTYyMDJiNTVlZDdkYzE0OTk5ZDRlYWM0NDllMzQzMTVlY2Y4IgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.fried_brown_egg"
+      },
+      "minecraft:food": {
+        "nutrition": 1,
+        "saturation": 1.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 0.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "fried_turtle_egg",
+    "client_item": "minecraft:cooked_chicken",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY3MTQ5OCwKICAicHJvZmlsZUlkIiA6ICJmNjhhMmE2NTNkNjU0NTQ1ODE0ZDg0OWI5NmU0MDllOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMdWdhdHR1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhkYjUxMWE5Y2E0NTc3NjJjNTA5ZDg1NDcyZjI0MTFjMTQ3ZmI4OGMyNWRmZDAyMDRkMGY3ZmZiODJkZTg5N2IiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.fried_turtle_egg"
+      },
+      "minecraft:food": {
+        "nutrition": 1,
+        "saturation": 1.9,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 0.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:water_breathing",
+                "duration": 1800,
+                "amplifier": 0
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "fried_sniffer_egg",
+    "client_item": "minecraft:cooked_chicken",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY3NzE5MSwKICAicHJvZmlsZUlkIiA6ICIzNDY4Y2VjMWFlOTY0YWRmYWQyNjEzMGEwZGQ0NjRkYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdXJlZWxta18iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjExNjY0MDc3YjVjN2FhNGVkMWViMmViNmNiM2VhOTg1ZTYyZjQwZjUzZThjZGExYTg4ZWI1MzViZWYyMWJmNiIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.fried_sniffer_egg"
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation": 4.5,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:night_vision",
+                "duration": 1800,
+                "amplifier": 0
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "fried_dragon_egg",
+    "client_item": "minecraft:cooked_chicken",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY4MzkwMywKICAicHJvZmlsZUlkIiA6ICJhMzExN2YyMzg3MWM0YzM5OTQ5M2I0OGMwYTliZmZlNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJhY2luNSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NDMyZjg2YWIxY2M2ZDM2OTYzZWZmMTU1NTE2MjI4ZDQ0NWMxMzFkYWVjMzdlYzc5Yzc4NzRhMmJmMWJiYWYiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.fried_dragon_egg"
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation": 8.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:max_stack_size": 64
+    }
+  },
+  {
+    "id": "sunflower_butter",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY5MDA0NiwKICAicHJvZmlsZUlkIiA6ICJiODQ5ZjE2MmRkNTE0ZjllYTUwZDlhNjRlZGUwZGIxNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4WF9Ob19JbmNvbWVfWHgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTU2MzEyNmU3NmYzMmNhNGY0M2U2MzhiODI0YTA4ZmQ3NTNhMjY2Mjc3NTBiYzQ1OGIwOWQ2YThmMGJlNTRiIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sunflower_butter"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation": 4,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "chocolate_block",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MzAwMjE3MywKICAicHJvZmlsZUlkIiA6ICJkOTdmOTI4NTY5NDA0MjZmODZkNGQ1MDAzZmU4MTRhNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJQcm9TcXVhZFRlYW1ZVCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hZjAxOGM3NTM1NGMxZDQxZWI4ZmJjY2YxNjFhMjdhZjJiYWVlODlhYmZjY2VhNDczZDQxOTk0YWM0YjJiMzYzIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.chocolate_block"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation": 2,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "macaron",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjY5ODEyMCwKICAicHJvZmlsZUlkIiA6ICIwMmI5NmI1OTdlMDA0OTUyYmM1ZmZjNDUwNmNiNmE0OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDaGFybGllc3RvbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82OTZlMDgyM2Y5ODk0YjkzNDRiZTlmMzk3MWQwZmUxYWJiZGNiZmZhMWY1NzU0NmU3NTEzOGUzNTMxYmIyMTMyIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.macaron"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 2,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "small_cake",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjcwMjY3MSwKICAicHJvZmlsZUlkIiA6ICJkNGUwNTFjZGRhNDU0NTUxYjk1ZWRiZjdkNTM1ZTA3ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbGVtZW50YWxfTWF4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFhYjg3OGZhNWE0NzIzYzMwZTFmZGQzNTA2ZTZhODcxZDYwN2EzYmUyZmZkMjJkNmNlNmJiNzY0MmJiZWE2NSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.small_cake"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 0.6,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "sauteed_kale",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjcwODc1OSwKICAicHJvZmlsZUlkIiA6ICI0MjJlMzdiNjc4ZGU0OTA2YWFiMWU5NGY0N2E5NGM0OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhOSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83YThkYzdiNDgyNjcyZGJiZjRmZmI1YzI0N2RlNzdiNzBlZTI1ZGJkNzY1ZTVhZDYyNTVlMTg1NGYwY2JjZTQ1IgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sauteed_kale"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 1.6,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 5,
+        "saturation": 6,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "raccoon_cupcake",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjcxMjI4MiwKICAicHJvZmlsZUlkIiA6ICIzZThhODgyM2ZlZGI0ZGYwODRmZjE1NmQ3ZDM0YzMxNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJoYXplbHByZXR6ZWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjZmZjkxZTA4ZDY4NTQ1Yjk5Y2VhZDRiZGQ3Nzk0NDg0MTI1ODhkNWI4NzRhNmE4NzU2ZWVjNjlmODFhYjAzZSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.raccoon_cupcake"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 1,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 8,
+        "can_always_eat": false
+      }
+    }
+  },
+  {
+    "id": "mooshroom_big_blue_egg",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjcxNzc3MSwKICAicHJvZmlsZUlkIiA6ICIyYjcyZWYyYWUzMmQ0Zjc1OGEyMThlMDI4MTViYmNjZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ2b2xrb2RhZl82MyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zYTA5MWQ3ZDJhMjYwM2IxZGQ5MGZlOWNmNWVkNGNhODM0NDJkM2FiMmYwYmYxNzYyNTVmMjlhOTNhOGFiYzIwIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_big_blue_egg"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:strength",
+                "duration": 220,
+                "amplifier": 1
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:food": {
+        "nutrition": 14,
+        "saturation": 19.9,
+        "can_always_eat": false
+      },
+      "minecraft:custom_data": {
+        "aste_burger": {
+          "filling": "minecraft:cooked_beef"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "italic": false,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mooshroom_big_brown_egg",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjczNDU0OSwKICAicHJvZmlsZUlkIiA6ICIyYmQyZTAxNGI5YWE0YzRjYmRmMzdmZjc5MzE2NDE5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdXRvU2tpbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85NTQ2ZmRjNzEyMjUzOGNmMTkwMGU4ZjA0NGE0NDExOTA3ZDkyZDJjOTJlMmU0NmNmMjhmYjE2ZjU5YmI1MmQ0IgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_big_brown_egg"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:strength",
+                "duration": 220,
+                "amplifier": 1
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:food": {
+        "nutrition": 14,
+        "saturation": 19.9,
+        "can_always_eat": false
+      },
+      "minecraft:custom_data": {
+        "aste_burger": {
+          "filling": "minecraft:cooked_beef"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "italic": false,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mooshroom_big_turtle_egg",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjczOTc5MiwKICAicHJvZmlsZUlkIiA6ICJlMDU1ZTcwM2ZhMzg0YjM5OThlZDYzZTY2NDM5ZjA3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJIeXBpeGVsXzM2NURfQmFuIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYxZjgxYWQyNTBkNzU1ZTEwMDMwNmYxNDU0NTVhNzg3Yjk1YjM1MTA4MTk1NWVhMzVkODkwZGJhNDVjNTQ5NjMiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_big_turtle_egg"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:strength",
+                "duration": 440,
+                "amplifier": 1
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:food": {
+        "nutrition": 14,
+        "saturation": 20.7,
+        "can_always_eat": false
+      },
+      "minecraft:custom_data": {
+        "aste_burger": {
+          "filling": "minecraft:cooked_beef"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "italic": false,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mooshroom_big_sniffer_egg",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc0NDkxNCwKICAicHJvZmlsZUlkIiA6ICJlMzk2ODc4MjUwZWM0MmFkOWFmZTJjNDExYjM4NjFiYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJlY2xpcHNlaXNvZmZsaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhlZGFhMzkwNjI2YjRkNmE3ZTU0MjM1OTg4ZDdiNmY4YjdiNjQ2OWE1N2E2NTUxM2JmMGRhMWEzMTliNDQ3MmQiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.mooshroom_big_sniffer_egg"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:consumable": {
+        "consume_seconds": 4.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:strength",
+                "duration": 440,
+                "amplifier": 1
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:food": {
+        "nutrition": 15,
+        "saturation": 23.3,
+        "can_always_eat": false
+      },
+      "minecraft:custom_data": {
+        "aste_burger": {
+          "filling": "minecraft:cooked_beef"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.minecraft.cooked_beef",
+          "italic": false,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "iced_water_i",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc0ODcwNSwKICAicHJvZmlsZUlkIiA6ICJmZDIwMGYwMDE4OTI0NzgxODI5OWIzZjE5Yzc4Y2E3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0dXNnIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U2MmU2ZmYyYjU1NTNiNGE1Y2VkZjVmMjA4NzkzZDI5ZGNlZGU0NzJhZTFmZDYwMTcxZDQzYTY2YmMwNzQzM2MiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.iced_water_i"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "iced_water_ii",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc1Njg0MCwKICAicHJvZmlsZUlkIiA6ICIyODlhOTY3YTI5ZGU0YjliYTljYmEwYzgxZDRkNWFjMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJoYW5uaHVtcyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NjdhNjY1NTQyNzgyNWZmODdhMWQxNjZhYmQ5ZWM5NGU1YTExMjU5OTUxNDgxZDkxMzIzMWRkZTY4MTI2Y2M1IgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.iced_water_ii"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "iced_water_iii",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc2MTQxNiwKICAicHJvZmlsZUlkIiA6ICJlZGUyYzdhMGFjNjM0MTNiYjA5ZDNmMGJlZTllYzhlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0aGVEZXZKYWRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVjZWI3NDg4YzA1NWNiNzYwYzZiNjMyYjE1ZGQxY2MxOTVhZmRhZDczZWE2Y2M5N2ZiNjNhZTA3MjY5NmM0ZDQiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.iced_water_iii"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "cocktail_classic",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjUxNjk2NCwKICAicHJvZmlsZUlkIiA6ICJhYzY1NDYwOWVkZjM0ODhmOTM0ZWNhMDRmNjlkNGIwMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGFjZUd1cmxTa3kiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc5MTRhNmRlMjAyZjg4MjMxM2Y3YzgwNjNkOTcyMWMwNjhlNmUwM2Q0ZmJjMzFiYzRiYTdjZTlkZGM5YmNlOSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.cocktail_classic"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:haste",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "cocktail_absolute_zero",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc2NjIxOCwKICAicHJvZmlsZUlkIiA6ICI2YTQ3NjRhZWEwNWY0MTE1OTc0NzFlZjNjYWU4ZTdmZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfSnV0a28zMzkwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I2OTE1YTIyZjlkYzdlNzM4MTllYWU1YWQ0ZjEyYjQ1NDVmNjZjNTZhNDg3MWU3MmI0NWY4Y2YyZTg5ZWEzYzgiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.cocktail_absolute_zero"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:dolphins_grace",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "cocktail_pink",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc3MjMwNCwKICAicHJvZmlsZUlkIiA6ICI3YjE3NjBiYmVkNTk0Mjc1YmU3ZjhjMGFlYmQzMmRiNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJpZ253aWxmcmV0bG92ZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTUyM2FlMmIzNGZlMDhhNWUxNGI0ZTIxMjM0N2Q3M2NiMDg1MzRlZjBiN2IwNWM0OGM1NmUzODBhN2UwZTQ4NyIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.cocktail_pink"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:regeneration",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "cocktail_zero_sugar",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MzAwNzUzOCwKICAicHJvZmlsZUlkIiA6ICI3MzFiOTdlYTI1MWM0ZjNmYTk0OTEwY2RkMmQwOTU4YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJJbU5vdEFDYXQ2IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q1NjVjMTIyMDJjMDNjMjUyZGI4N2YxZDY1NDg5ZmE4OGE5MmVlMGY1ODFhZTVmZDg2NDMwZmVmMjA5MzE3MzMiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.cocktail_zero_sugar"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:night_vision",
+                "duration": 6000,
+                "amplifier": 0,
+                "show_particles": false
+              }
+            ],
+            "probability": 1.0
+          }
+        ]
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "cocktail_iced",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc0ODcwNSwKICAicHJvZmlsZUlkIiA6ICJmZDIwMGYwMDE4OTI0NzgxODI5OWIzZjE5Yzc4Y2E3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0dXNnIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U2MmU2ZmYyYjU1NTNiNGE1Y2VkZjVmMjA4NzkzZDI5ZGNlZGU0NzJhZTFmZDYwMTcxZDQzYTY2YmMwNzQzM2MiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.cocktail_iced"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "berry_frappe",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc4MTE0NCwKICAicHJvZmlsZUlkIiA6ICIxOTc0ZWI5YzU5NjY0MTc3OTMxNzQ1ZDFmMmIwYTUyNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJhY3Rpb24zNiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83MmYwN2I2MjlhZGIyNjkzOGIzNzE2NDZjYmViMjRhNDg2MDM1YzhlNTkzMWRjNTgyYjhmMWY0MDIzNTc3ZTQ1IgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.berry_frappe"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation": 3,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "berry_hot_drink",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjc5NjU0MiwKICAicHJvZmlsZUlkIiA6ICJjNGRiNjkxZDNkYmU0ZWI5YThiNjgzM2I4ODNkYmM0NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJpbW5reXkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWRlYjRjODZjMzkyMjlhZDYyMWY0MmFhYmE0ZjhiNGI5OTYyOWE3MTRkMDY4OTVmYzE4MGM4ODZlZjIxYTJiNyIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.berry_hot_drink"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation": 3,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "sunflower_frappe",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjgwMzkyNywKICAicHJvZmlsZUlkIiA6ICJjOWM5YzkwOWIxNTI0ZDgzODY5NzU2OTE0M2JmNTY4OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6dWtlbWF4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI1YzVkZGI0MjZiMDdhNjA5NTY4MGVhZGYxZGMwNzBiYmJhMjIxODc1ZWIzOWQxOGQxMTA3OTIzNGJlZjE0NmQiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sunflower_frappe"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 8,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "sunflower_hot_drink",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjgwOTAzMiwKICAicHJvZmlsZUlkIiA6ICIxN2Q0ODA1ZDRmMTA0YTA5OWRiYzJmNzYzMDNjYmRkZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJnaWZ0bWV0b25uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTkzNTYwODg5MGFiMDc4NjEzY2ZlMTU0MzQ3ZWI2NTAyYjE2MGNkM2NlNmRmZWQwYWU0NWM0NzIxMDViYjA0YSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sunflower_hot_drink"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 8,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "chocolate_frappe",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjgxMzE4NywKICAicHJvZmlsZUlkIiA6ICJkZWFmNjAxNDU1NDY0MGU5YWJmNmUyMWZiZDgyZDU2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBaWxvcnlLIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzliNGFjNWM0Y2E2NDRkYmE4ZGIwNzBmYzQyNDBjYzI4NDZlZWEyODk2ZGY1ZTExM2ZmNmJlYzlhMDAxYTE5YzAiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.chocolate_frappe"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 6,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "chocolate_hot_drink",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjgyNjQ1NiwKICAicHJvZmlsZUlkIiA6ICI2NGY0MGFiNzFmM2E0NGZiYjg0N2I5ZWFhOWZjNDRlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJvZGF2aWRjZXNhciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xZTBmZDM2ZGQ0YmNjZWRkYjA5ZmQ4M2RiZWFhZDM2OTZiYjViOTA0MTA1OTJjZTAxZDAxYWE0ZWY1MTNhYTExIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.chocolate_hot_drink"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 6,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "blossom_frappe",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjgzMTg3MywKICAicHJvZmlsZUlkIiA6ICI2YjllM2Q0MDRiZmY0MTEyODJiY2VkOTAzY2M3ZDJmZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJsdWgyOSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80YWQxZTUzYWZiMzU5YzllMWM5YzhmNDU0YTJkMjgxZTk4Yzk1NzllZDZmZWU3MGQ4ZWI5ZGJjODYxN2RhMGVkIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.blossom_frappe"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation": 2,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      },
+      "minecraft:custom_data": {
+        "aste_drink": {
+          "ice": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "blossom_hot_drink",
+    "client_item": "minecraft:potion",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg0MDUzMiwKICAicHJvZmlsZUlkIiA6ICI1NjExYmE1MjFmNDM0OWYwOWE0MTI5ZTM0NjQzMDM1OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHdXlOYW1lZEthaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzNkNmQ2YThjOTIwNWJhZDAyZDhiZTY3ODI5ZDExMjRiNGNmYTk4MDQ1MzI3NWU4NTdmNDJlN2QwOGQzMTQ1YSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.blossom_hot_drink"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "consume_seconds": 3,
+        "animation": "drink",
+        "sound": "minecraft:entity.generic.drink",
+        "has_consume_particles": false
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation": 2,
+        "can_always_eat": true
+      },
+      "minecraft:use_remainder": {
+        "id": "minecraft:glass_bottle",
+        "count": 1
+      }
+    }
+  },
+  {
+    "id": "sandwich_egg_1",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg0NDk1MSwKICAicHJvZmlsZUlkIiA6ICI0YzZhZTVkNzc0ZDE0MjBkYmJiNThjNDMzZGM3NjNlMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJKdXN0VHJhbnNHaXJsIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M2YjY1YzM4YTM2MjUzODM2ZDYyZjBhNmE5NWY1ZTUwMWE2NmQxOGY0ZWM4MGM3NGNiOTI2YTZkNGY5MjIyMWUiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_egg_1"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 7.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 2.4,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_egg",
+          "count": 1
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_egg"
+            },
+            1
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            6,
+            7.1
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_egg_2",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg0OTY1MSwKICAicHJvZmlsZUlkIiA6ICIyZmI1ZGJhYTY2NTA0OGEyYjZhYzU5YWE2Nzk5MDYzNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkcmFnbG9uZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc5OTgzYjFkYjcxYjk1NGEyNTk2MmFkOThlOTQ1MjU1ZDY3MDAxZWUxODhlMjkzNGE1OTEwNDY0MzM0MWM3MSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_egg_2"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 7,
+        "saturation": 8.2,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3.2,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_egg",
+          "count": 2
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_egg"
+            },
+            2
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            7,
+            8.2
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_egg_3",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg1NDc1MiwKICAicHJvZmlsZUlkIiA6ICI2NDEwZjRiZjMwNDU0OTdmODBjZDI4NWIyYmJiNTk5NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl8xNSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81MjVhNjI1MTUxNDQ1MzhiM2JhYzc5NmQ1ZjkxNzE4YmJjMTc3YTJhMGYzNGMzMjVmNGY3Yzg4NzgzM2E1YjdiIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_egg_3"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 9.3,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_egg",
+          "count": 3
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_egg"
+            },
+            3
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            8,
+            9.3
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_blue_egg_1",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg2NTM3NiwKICAicHJvZmlsZUlkIiA6ICI1ZTI1YzI0ZmIxMGI0MTlmOWIzYTQzMWIyOTYzYjQ2YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ2NHIxbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hOTllOWRjYWUzY2VhZGNiYjk4MzQzYzk2YTEzMDRiMmRkMjhlNWRiYTc5ZDQwM2FiYzk5ODlmMDUyODlmM2YyIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_blue_egg_1"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 7.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 2.4,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_blue_egg",
+          "count": 1
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_blue_egg"
+            },
+            1
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            6,
+            7.1
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_blue_egg_2",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg2OTQzMSwKICAicHJvZmlsZUlkIiA6ICIzY2ZhYzBlMjQxNzg0ZTcwOWNkYzQ2YWU5YTg1ZjFlMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJQZW5ueV9UVF9Mb3ZlciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NTdlMDJiN2QxNzk2YWM1Y2EyYjZhMjAwNjc5NzY3YmU4NWM0ODlmODg1ZGEwMGRiNWE1ODQyN2U0ODIwOTU3IgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_blue_egg_2"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 7,
+        "saturation": 8.2,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3.2,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_blue_egg",
+          "count": 2
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_blue_egg"
+            },
+            2
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            7,
+            8.2
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_blue_egg_3",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg3NTcxMywKICAicHJvZmlsZUlkIiA6ICJiZTFkOTJiYTkwY2E0NzMwYTIyMzQ2MTIxZWM2MTNmMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUZW5zb3JCeXRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U2NzlhNDZhN2UzYzIzNDA5Yzg1ZjhmZWFlZjM1OTVkM2Q5OWMyOGE0ODVlODdkNDk3MDM0ZDk4Y2E1NTU1NTIiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_blue_egg_3"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 9.3,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_blue_egg",
+          "count": 3
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_blue_egg"
+            },
+            3
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            8,
+            9.3
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_brown_egg_1",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1NjI1MjM5NSwKICAicHJvZmlsZUlkIiA6ICI2OTU3YjQyOTZiOTI0NGJkOGQzNWJiZGU4M2JiZDI3OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJjb2xpblBBUEEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY4YzVmOGMxYzIzMzFlYjUxZGQzODI2N2I5YTgyZjM2MGJlMzUxMzFjNWMzOTcwMGVlMDIyNGNmNWNjZTA3ZSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_brown_egg_1"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 7.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 2.4,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_brown_egg",
+          "count": 1
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_brown_egg"
+            },
+            1
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            6,
+            7.1
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_brown_egg_2",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg4NDA5MiwKICAicHJvZmlsZUlkIiA6ICIxMDJiMWQxOGFhZTg0ZjQzYWMyYTY1MjQyNzdjMDU0NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNeXRob2xvdGwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmRmN2FkMGZkZjgyNzIzYjJmMTRkYWY4YmI4NjllZWZkNTU5ZTRkMDkwNjJhOWE2NmM0YWY2OWQxNjlkYWMwMyIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_brown_egg_2"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 7,
+        "saturation": 8.2,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3.2,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_brown_egg",
+          "count": 2
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_brown_egg"
+            },
+            2
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            7,
+            8.2
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_brown_egg_3",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1NjI1Nzk2NSwKICAicHJvZmlsZUlkIiA6ICI2NGY0MGFiNzFmM2E0NGZiYjg0N2I5ZWFhOWZjNDRlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJvZGF2aWRjZXNhciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jY2MxMDZkYTI4MjQxOWI4NTAxNDBjMTliOTI2Njk3YTRiZDg0NWYzY2NmMDUwNTg3OTBiMjc2YzFkZTIwZTllIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_brown_egg_3"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 9.3,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_brown_egg",
+          "count": 3
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_brown_egg"
+            },
+            3
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            8,
+            9.3
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_turtle_egg_1",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg5MjY4NCwKICAicHJvZmlsZUlkIiA6ICIzOWEzOTMzZWE4MjU0OGU3ODQwNzQ1YzBjNGY3MjU2ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZW1pbmVjcmFmdGVybG9sIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMyNTc3N2Q5NTZkMzUxMjBmOTJmZjYwNTQ5YmM2NzQ1MjEwYjJhOWE5MjQ4NzBmZTIxMTUxMzkwNGQxNGZlZGUiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_turtle_egg_1"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 7.9,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 2.4,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_turtle_egg",
+          "count": 1
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_turtle_egg"
+            },
+            1
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            6,
+            7.9
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_turtle_egg_2",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjg5NzEyOCwKICAicHJvZmlsZUlkIiA6ICJkZTU3MWExMDJjYjg0ODgwOGZlN2M5ZjQ0OTZlY2RhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfTWluZXNraW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRlOWQ5Nzg4NzNjOGY3NmU0Y2U4NzhkM2YwZjE2ZDYxMDIxYmY1MTAzYTdmNmZlMzE5ZmE3OGNjMzBjNmNkZSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_turtle_egg_2"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 7,
+        "saturation": 9.8,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3.2,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_turtle_egg",
+          "count": 2
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_turtle_egg"
+            },
+            2
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            7,
+            9.8
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_turtle_egg_3",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1NjI2MzQ0OCwKICAicHJvZmlsZUlkIiA6ICJlZDUzZGQ4MTRmOWQ0YTNjYjRlYjY1MWRjYmE3N2U2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICI0MTQxNDE0MWgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjZiYjBjYzZjNGI1NjI1ZmU4NmQ5MjRmYTRhZGNmMmE2MTg4OTk0MDY3NGU0YjNjMDAzNjRkYmFmMDQ1NGNjMSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_turtle_egg_3"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 8,
+        "saturation": 11.7,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 4.0,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_turtle_egg",
+          "count": 3
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_turtle_egg"
+            },
+            3
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            8,
+            11.7
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_sniffer_egg_1",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjkwODQ3NCwKICAicHJvZmlsZUlkIiA6ICI5ODA4NmFkMDNiZjc0YTA5OGY2YTEyMzkzOWJlZjhlNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJwZXN0aWNpZGEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJlMGU5NGU0MWM1NmJkZTJmZWMxMDc3ZGU5YjQ4ZDQ3OGM5Mzg2MTMzNmI0Y2ZiNWNmYWIyNDllZGRkOGI1NSIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_sniffer_egg_1"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 7,
+        "saturation": 10.5,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3.2,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_sniffer_egg",
+          "count": 1
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_sniffer_egg"
+            },
+            1
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            7,
+            10.5
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_sniffer_egg_2",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjkyNzQyNywKICAicHJvZmlsZUlkIiA6ICI2NGRiNmMwNTliOTk0OTM2YTY0M2QwODEwODE0ZmJkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVTaWx2ZXJEcmVhbXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y4MDA4ODk0ZmEyZTA5MzE0ODE4Njg0M2Y5NzE1Zjk1NjlkNWM3MTgwMzNlNmUxOWUyODY0NmJjODlhM2E3NyIKICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_sniffer_egg_2"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 9,
+        "saturation": 15.0,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 4.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_sniffer_egg",
+          "count": 2
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_sniffer_egg"
+            },
+            2
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            9,
+            15.0
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_sniffer_egg_3",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjkzMjYxMSwKICAicHJvZmlsZUlkIiA6ICIyYjcyZWYyYWUzMmQ0Zjc1OGEyMThlMDI4MTViYmNjZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ2b2xrb2RhZl82MyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81NmYxMTRkNTQ5OTMxYWFmZTMyYjA3NDdkMDEyOTNkMDRkODhmNDA5ZjJlYWFkNDg1YTJjMmFjNGZiYmY4ZDUiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_sniffer_egg_3"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 11,
+        "saturation": 19.5,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 6.4,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_sniffer_egg",
+          "count": 3
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_sniffer_egg"
+            },
+            3
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            11,
+            19.5
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_dragon_egg_1",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1MjkzNzU1OCwKICAicHJvZmlsZUlkIiA6ICJmODY0ZjY3ZGJlN2Y0OTBlYTZlODQzMjg2M2NkZWMxOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCb3lmcmllbmQ1MDY1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzcyNDM5Y2Q4YjY1MTk4Y2EyZWZhODRkODExNjMzZGM4ZmQwODlkZDljMjMwODUzOTU3ZGYzYzJkZjZjNDVmYmYiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_dragon_egg_1"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 7,
+        "saturation": 14.1,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 3.2,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_dragon_egg",
+          "count": 1
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_dragon_egg"
+            },
+            1
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            7,
+            14.1
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_dragon_egg_2",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjk0MjcwOSwKICAicHJvZmlsZUlkIiA6ICJlMzk2ODc4MjUwZWM0MmFkOWFmZTJjNDExYjM4NjFiYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJlY2xpcHNlaXNvZmZsaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhjYTRkMWNmNzE5OWE0MDBlNGUwOTYwNzZiMDE3NWUyMjIyZjgzMDVhMzZhMzg3YzM0OTFmYzBhOWU5MGM1MDQiCiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_dragon_egg_2"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 9,
+        "saturation": 22.2,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 4.8,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_dragon_egg",
+          "count": 2
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_dragon_egg"
+            },
+            2
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            9,
+            22.2
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "sandwich_dragon_egg_3",
+    "client_item": "minecraft:bread",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjA1Mjk0NzE4MSwKICAicHJvZmlsZUlkIiA6ICIyODlmYmYwZGViMDU0MTI5YWZlYzBhMWQzMDBlOTgwYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJqb2hubnlsaWtlcGllMiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lMGMzYWVjOTMwNGNkMTBjYTE1ZTQ1NjE5NGRmNjUxNWNiYTE2YTVjNDNmZDBhNDAxYTdlNDRlNjdlNTM2YjVkIgogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "color": "gold",
+        "italic": false,
+        "translate": "item.aste.sandwich_dragon_egg_3"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:food": {
+        "nutrition": 11,
+        "saturation": 30.3,
+        "can_always_eat": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 6.4,
+        "animation": "eat",
+        "sound": "minecraft:entity.generic.eat",
+        "has_consume_particles": false
+      },
+      "minecraft:custom_data": {
+        "aste_sandwich": {
+          "egg": "aste:fried_dragon_egg",
+          "count": 3
+        }
+      },
+      "minecraft:lore": [
+        {
+          "translate": "text.aste.portion",
+          "with": [
+            {
+              "translate": "item.aste.fried_dragon_egg"
+            },
+            3
+          ],
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "text.aste.nutrition",
+          "with": [
+            11,
+            30.3
+          ],
+          "color": "gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+]

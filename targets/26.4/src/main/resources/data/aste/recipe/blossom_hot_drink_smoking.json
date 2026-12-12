@@ -1,0 +1,11 @@
+{
+  "experience": 0.1,
+  "ingredient": "aste:blossom_frappe",
+  "result": {
+    "id": "aste:blossom_hot_drink",
+    "count": 1
+  },
+  "cookingtime": 100,
+  "category": "food",
+  "type": "minecraft:smoking"
+}

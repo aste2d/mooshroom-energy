@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mooshroom_foods",
+  "ingredients": [
+    "aste:sunflower_butter",
+    "aste:chocolate_block",
+    "aste:small_cake",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "aste:raccoon_cupcake",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mooshroom_energy",
+  "version": "${version}",
+  "name": "Mooshroom Energy",
+  "description": "Drinks, burgers and fried eggs. By aste.",
+  "authors": [
+    "aste"
+  ],
+  "contact": {
+    "homepage": "https://www.aste.uk"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.aste2d.mooshroom.MooshroomEnergy"
+    ]
+  },
+  "mixins": [
+    "mooshroom-drinks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "polymer-core": ">=0.18.7"
+  },
+  "icon": "assets/mooshroom_energy/icon.png"
+}

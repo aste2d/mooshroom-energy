@@ -1,7 +1,19 @@
 {
-	"pack": {
-		"pack_format": 15,
-		"supported_formats": [15, 18],
-		"description": [{"text":"Mooshroom Energy","color":"gold"},{"text":"Made by aste","color":"yellow"}]
-	}
+  "pack": {
+    "description": [
+      {
+        "text": "Mooshroom Energy",
+        "color": "gold"
+      },
+      {
+        "text": "Made by aste",
+        "color": "yellow"
+      }
+    ],
+    "min_format": 129,
+    "max_format": [
+      129,
+      0
+    ]
+  }
 }

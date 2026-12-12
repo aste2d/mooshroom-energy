@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.aste2d.mooshroom.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "DrinkConsumeMixin",
+    "PlacementRemainderMixin",
+    "DrinkHeatingMixin",
+    "DrinkTemperatureMixin",
+    "DrinkEntityMixin",
+    "PlayerModeMixin",
+    "AdvancementHubMixin",
+    "EffectClearMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

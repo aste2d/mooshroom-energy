@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mooshroom_foods",
+  "ingredients": [
+    "minecraft:baked_potato",
+    "minecraft:baked_potato",
+    "minecraft:paper",
+    "minecraft:red_dye"
+  ],
+  "result": {
+    "id": "aste:mooshroom_donalds",
+    "count": 1
+  }
+}

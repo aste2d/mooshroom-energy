@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "aste:mooshroom_big"
+    },
+    "title": {
+      "translate": "adv.aste.mooshroom/burger.title"
+    },
+    "description": {
+      "translate": "adv.aste.mooshroom/burger.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#aste:ordinary_burgers"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "aste:mooshroom/fried_eggs"
+}

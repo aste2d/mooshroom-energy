@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "mooshroom_energy_gametest",
+  "version": "1.0.0",
+  "name": "Mooshroom Energy server fixtures",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": ["com.aste2d.mooshroom.MooshroomGameTests"]
+  },
+  "depends": {
+    "mooshroom_energy": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}

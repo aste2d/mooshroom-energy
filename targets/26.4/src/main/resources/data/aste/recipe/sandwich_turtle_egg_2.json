@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sandwich",
+  "ingredients": [
+    "minecraft:bread",
+    "aste:fried_turtle_egg",
+    "aste:fried_turtle_egg"
+  ],
+  "result": {
+    "id": "aste:sandwich_turtle_egg_2",
+    "count": 1
+  }
+}

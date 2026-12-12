@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mooshroom_foods",
+  "ingredients": [
+    "minecraft:sunflower",
+    "#aste:seeds",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "aste:sunflower_butter",
+    "count": 1
+  }
+}

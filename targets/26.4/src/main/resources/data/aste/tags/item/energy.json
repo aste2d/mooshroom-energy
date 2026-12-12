@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "aste:mooshroom_energy",
+    "aste:mooshroom_energy_absolute_zero",
+    "aste:mooshroom_energy_pink",
+    "aste:mooshroom_energy_zero_ultra"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "aste:berry_hot_drink",
+    "aste:sunflower_hot_drink",
+    "aste:chocolate_hot_drink",
+    "aste:blossom_hot_drink"
+  ]
+}

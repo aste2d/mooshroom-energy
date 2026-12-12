@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "aste:cocktail_classic",
+    "aste:cocktail_absolute_zero",
+    "aste:cocktail_pink",
+    "aste:cocktail_zero_sugar",
+    "aste:cocktail_iced"
+  ]
+}

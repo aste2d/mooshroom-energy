@@ -1,0 +1,178 @@
+[
+  {
+    "id": "mooshroom_energy",
+    "name": "Mooshroom Energy",
+    "texture_url": "https://textures.minecraft.net/texture/7fe3deebe959822a905870f46ae4966c974596b9a5e8594ce1e2f5adf6e23c73",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "mooshroom_energy_absolute_zero",
+    "name": "Mooshroom Energy",
+    "texture_url": "https://textures.minecraft.net/texture/ca182339b619363a078d752e9c1c3af9a1fccfea3449e0e37802e24a24903dd9",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "mooshroom_energy_pink",
+    "name": "Mooshroom Energy",
+    "texture_url": "https://textures.minecraft.net/texture/1b5b3f75b6b3d72f93f6b06fca3b6df3bf2ec0560c280fa90141c0ac3521a5bc",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "mooshroom_energy_zero_ultra",
+    "name": "Mooshroom Energy",
+    "texture_url": "https://textures.minecraft.net/texture/37d38afafab6e6f27b88100e9ff5efd97c14a7c079e67d3997e21e377adda298",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "mooshroom_big",
+    "name": "Big Moosh",
+    "texture_url": "https://textures.minecraft.net/texture/950391b1383d9ef9e6e7bf5f82d1cf882d81e2b004de369f729eda04b2ea63d3",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "mooshroom_big_grand",
+    "name": "Grand Big Moosh",
+    "texture_url": "https://textures.minecraft.net/texture/dc14cf2234aef023dc4e4c30c1bde017729d7007e1e26d35a84f66a56b2ca1d8",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "mooshroom_donalds",
+    "name": "MooshDonalds",
+    "texture_url": "https://textures.minecraft.net/texture/a8fa562856959dfefbc1328cdfd9d430b65af7f24cf326400767305b34c5b2e5",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "fried_egg",
+    "name": "Fried Egg",
+    "texture_url": "https://textures.minecraft.net/texture/e51ecdd1480c1e6f969e3e459f82c8f26cf043fd0593b2c79cc235123129d885",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "fried_blue_egg",
+    "name": "Fried Blue Egg",
+    "texture_url": "https://textures.minecraft.net/texture/cb11de4b6f8f60f65f571f7ea62003407a4fb7a0a3d81af1485c0c24ae73ea45",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "fried_brown_egg",
+    "name": "Fried Brown Egg",
+    "texture_url": "https://textures.minecraft.net/texture/ec06564bca30be6b6b8a2e517d0d455a798ebb62a1dca73ea8d846c4f4ae349c",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "fried_turtle_egg",
+    "name": "Fried Turtle Egg",
+    "texture_url": "https://textures.minecraft.net/texture/870b613894b2b85cb56d5766b9ff105ba8ba78567ee68b14848ebee6f71dce33",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "fried_sniffer_egg",
+    "name": "Fried Sniffer Egg",
+    "texture_url": "https://textures.minecraft.net/texture/9de4e2c73b4a363e27ddd44a563febaeeb79819e79a81ecb027188b0894966f7",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "fried_dragon_egg",
+    "name": "Fried Dragon Egg",
+    "texture_url": "https://textures.minecraft.net/texture/f31a33aab5601753e2cc6e6b2666013d0f1d74c697bca081f5567df58144b69b",
+    "role": "existing_item_original"
+  },
+  {
+    "id": "matcha-latte",
+    "name": "matcha-latte",
+    "texture_url": "https://textures.minecraft.net/texture/247f92009ebae46b28d24ee4e02eeea6dc31964c34b6b6faf461975020ae06c3",
+    "page": "https://minecraft-heads.com/custom-heads/head/79924-matcha-latte",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "caramel-macchiato",
+    "name": "caramel-macchiato",
+    "texture_url": "https://textures.minecraft.net/texture/4af0f969061d24a3de2583a513832bc196c98f9b2c9d5a5063ae126bcc9ddb14",
+    "page": "https://minecraft-heads.com/custom-heads/head/79923-caramel-macchiato",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "raspberry-frappe",
+    "name": "raspberry-frappe",
+    "texture_url": "https://textures.minecraft.net/texture/c12808eefeac3e6ff0eacbf5f11354d57f14c7f53d56bedf11833704fbfd8c2f",
+    "page": "https://minecraft-heads.com/custom-heads/head/79914-raspberry-frappe",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "vanilla-frappe",
+    "name": "vanilla-frappe",
+    "texture_url": "https://textures.minecraft.net/texture/a2d05bc89ea42164cece9cc197704d88a581c7c55288dd24e8a534cfb737d670",
+    "page": "https://minecraft-heads.com/custom-heads/head/79917-vanilla-frappe",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "chocolate-frappe",
+    "name": "chocolate-frappe",
+    "texture_url": "https://textures.minecraft.net/texture/f232152cec11414a08a114a164f1b55abf369f6e4d328446f8309764df189d1b",
+    "page": "https://minecraft-heads.com/custom-heads/head/79918-chocolate-frappe",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "banana-frappe",
+    "name": "banana-frappe",
+    "texture_url": "https://textures.minecraft.net/texture/a62e47e6823e0706d01f477d4c3808dd39b93642ab09f940b7095cbbed292ef5",
+    "page": "https://minecraft-heads.com/custom-heads/head/79915-banana-frappe",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "macaron",
+    "name": "macaron",
+    "texture_url": "https://textures.minecraft.net/texture/116c2688b1ea16024082bb62e3f1deb3476dc66f50372e4ba58b7dac2b8fe7ff",
+    "page": "https://minecraft-heads.com/custom-heads/head/120851-macaron",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "chocolate_block",
+    "name": "chocolate_block",
+    "texture_url": "https://textures.minecraft.net/texture/aa4ed64b736b3c5f3cc60a9a98b0a7ab1017e70a1b9977d3ffdd744dba765c32",
+    "page": "https://minecraft-heads.com/custom-heads/head/127812-chocolate-block",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "small_cake",
+    "name": "small_cake",
+    "texture_url": "https://textures.minecraft.net/texture/f7d3380edecbe1cc1d515d6dad44870457b1f248f25d9358315b8d2f3ccf967b",
+    "page": "https://minecraft-heads.com/custom-heads/head/127288-cake",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "cocktail_reference",
+    "name": "cocktail_reference",
+    "texture_url": "https://textures.minecraft.net/texture/b573bef404789656a6fd21749e85f6924cfe8486ac06a78194ad75f34c2b14a5",
+    "page": "https://minecraft-heads.com/custom-heads/head/121995-wine-glass-sweet-truffle",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "sunflower_butter",
+    "name": "sunflower_butter",
+    "texture_url": "https://textures.minecraft.net/texture/2d9f7135c77ac5ae335578f625dc1fdb88bd4d67b02a5176eafa5fe2e886944e",
+    "page": "https://minecraft-heads.com/custom-heads/head/127867-sunflower-butter",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "sauteed_kale",
+    "name": "sauteed_kale",
+    "texture_url": "https://textures.minecraft.net/texture/643d90133e8c5db328bc044f1cf7b55d8944ba4333a900d5283eec5bb801eff3",
+    "page": "https://minecraft-heads.com/custom-heads/head/68832-sauteed-kale",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "raccoon_cupcake",
+    "name": "raccoon_cupcake",
+    "texture_url": "https://textures.minecraft.net/texture/20c2b93664ab3758e3a03230df5885252c0c06ff1a56983913d20086ec6c59da",
+    "page": "https://minecraft-heads.com/custom-heads/head/62316-raccoon-cupcake",
+    "role": "selected_reference_original"
+  },
+  {
+    "id": "sandwich_vertical",
+    "name": "Sandwich (vertical)",
+    "texture_url": "https://textures.minecraft.net/texture/d8d49716ba9fdc0d5775c20c6903c0f82c0afc8687715bf936cd02e971c090ca",
+    "page": "https://minecraft-heads.com/custom-heads/head/47737-sandwich-vertical",
+    "role": "sandwich_reference"
+  }
+]

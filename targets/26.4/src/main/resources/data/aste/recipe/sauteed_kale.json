@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mooshroom_foods",
+  "ingredients": [
+    "minecraft:sea_pickle",
+    "minecraft:sea_pickle",
+    "minecraft:sea_pickle",
+    "minecraft:tall_grass"
+  ],
+  "result": {
+    "id": "aste:sauteed_kale",
+    "count": 2
+  }
+}

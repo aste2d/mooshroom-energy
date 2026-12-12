@@ -1,0 +1,11 @@
+{
+  "experience": 0.1,
+  "ingredient": "aste:sunflower_frappe",
+  "result": {
+    "id": "aste:sunflower_hot_drink",
+    "count": 1
+  },
+  "cookingtime": 100,
+  "category": "food",
+  "type": "minecraft:smoking"
+}

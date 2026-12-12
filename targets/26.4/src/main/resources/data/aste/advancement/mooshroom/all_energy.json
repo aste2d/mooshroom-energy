@@ -1,0 +1,74 @@
+{
+  "display": {
+    "icon": {
+      "id": "aste:mooshroom_energy_zero_ultra"
+    },
+    "title": {
+      "translate": "adv.aste.mooshroom/all_energy.title"
+    },
+    "description": {
+      "translate": "adv.aste.mooshroom/all_energy.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "mooshroom_energy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "aste:mooshroom_energy"
+          }
+        ]
+      }
+    },
+    "mooshroom_energy_absolute_zero": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "aste:mooshroom_energy_absolute_zero"
+          }
+        ]
+      }
+    },
+    "mooshroom_energy_pink": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "aste:mooshroom_energy_pink"
+          }
+        ]
+      }
+    },
+    "mooshroom_energy_zero_ultra": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "aste:mooshroom_energy_zero_ultra"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "aste:mooshroom/first_drink",
+  "requirements": [
+    [
+      "mooshroom_energy"
+    ],
+    [
+      "mooshroom_energy_absolute_zero"
+    ],
+    [
+      "mooshroom_energy_pink"
+    ],
+    [
+      "mooshroom_energy_zero_ultra"
+    ]
+  ]
+}

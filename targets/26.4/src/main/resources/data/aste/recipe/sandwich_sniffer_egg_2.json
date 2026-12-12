@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sandwich",
+  "ingredients": [
+    "minecraft:bread",
+    "aste:fried_sniffer_egg",
+    "aste:fried_sniffer_egg"
+  ],
+  "result": {
+    "id": "aste:sandwich_sniffer_egg_2",
+    "count": 1
+  }
+}

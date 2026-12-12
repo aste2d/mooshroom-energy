@@ -1,0 +1,11 @@
+{
+  "experience": 0.1,
+  "ingredient": "aste:berry_frappe",
+  "result": {
+    "id": "aste:berry_hot_drink",
+    "count": 1
+  },
+  "cookingtime": 100,
+  "category": "food",
+  "type": "minecraft:smoking"
+}

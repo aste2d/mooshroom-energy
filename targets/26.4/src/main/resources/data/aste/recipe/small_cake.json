@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "mooshroom_foods",
+  "ingredients": [
+    "minecraft:cake"
+  ],
+  "result": {
+    "id": "aste:small_cake",
+    "count": 4
+  }
+}
